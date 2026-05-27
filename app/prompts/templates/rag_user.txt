@@ -1,0 +1,6 @@
+Contexto:
+{context}
+
+Pergunta: {query}
+
+Resposta:
